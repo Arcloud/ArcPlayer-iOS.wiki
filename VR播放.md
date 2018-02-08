@@ -1,10 +1,12 @@
 #### 1. 平台支持
 iOS SDK 8.0及以上
 #### 2. 添加SDK的头文件和依赖库
-* inc目录下的所有头文件
-* lib目录下包含的静态库
-* 添加系统库：AudioToolbox.framework，VideoToolbox.framework，CoreMedia.framework，CoreMotion.framework，
-        libstdc++.dylib(libstdc++.tbd)
+* inc目录下的所有头文件  
+AMMF360PlayerViewController.h，AMMFPlayerError.h
+* lib目录下包含的静态库  
+libAMMF360PlayerViewController.a
+* 添加系统库  
+AudioToolbox.framework，VideoToolbox.framework，CoreMedia.framework，CoreMotion.framework，libstdc++.dylib(libstdc++.tbd)
 #### 3. 注意事项
 * 如果要设置影院模式的背景图或者是畸变参数，请在startPlaybackWithUrl:接口之前调用
 * 在接收到AMMFPlayerIsPreparedToPlayDidChangeNotification这个通知之后再在主线程调用playPlayback
