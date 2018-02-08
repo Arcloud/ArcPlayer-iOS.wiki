@@ -25,7 +25,10 @@
 
 #### 2.2 添加头文件和库文件
 
-inc目录下amcomdef.h, amconstant.h, amtypes.h, ARCPlayer.h和AMMFPlayerError.h
-
-lib目录下包含的静态库，系统库libresolv.tbd，AudioToolbox.frameork，AVFoundation.framework，CoreGraphics.framework ，CoreMedia.framework ，MediaPlayer.framwork ，VideoToolbox.framework
+* inc目录下的所有头文件  
+amcomdef.h, amconstant.h, amtypes.h, ARCPlayer.h和AMMFPlayerError.h
+* lib目录下包含的静态库  
+libARCPlayer.a
+* 添加系统库  
+libresolv.tbd，AudioToolbox.frameork，AVFoundation.framework，CoreGraphics.framework ，CoreMedia.framework，MediaPlayer.framwork ，VideoToolbox.framework
 
